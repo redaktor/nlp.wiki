@@ -1,6 +1,3 @@
-
-**status:** 
-
 ## we can detect 780 languages now
 for usage see test_i18n.js in /_dev !
 
