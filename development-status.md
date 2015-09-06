@@ -1,4 +1,4 @@
-Welcome to the nlp wiki!
+
 **status:** 
 
 ## we can detect 780 languages now
