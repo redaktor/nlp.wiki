@@ -1,6 +1,7 @@
 Welcome to the nlp wiki!
+**status:** 
 
-**status:** we can detect 780 languages now,
+## we can detect 780 languages now
 for usage see test_i18n.js in /_dev !
 
 - specify languages you want to detect
